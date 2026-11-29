@@ -19,7 +19,7 @@
             "open_issues": 2006,
             "owner": "apache",
             "repo": "mxnet",
-            "stars": 20787,
+            "stars": 20786,
             "topics": [
               "mxnet"
             ]
@@ -42,7 +42,7 @@
             "open_issues": 522,
             "owner": "apple",
             "repo": "turicreate",
-            "stars": 11152,
+            "stars": 11153,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -67,7 +67,7 @@
             "open_issues": 65,
             "owner": "tf-coreml",
             "repo": "tf-coreml",
-            "stars": 1327,
+            "stars": 1326,
             "topics": []
           },
           "first_seen": "2026-08-28T12:57:54.609Z"
@@ -144,7 +144,7 @@
             "open_issues": 13,
             "owner": "Swift-AI",
             "repo": "Swift-AI",
-            "stars": 6029,
+            "stars": 6028,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -679,11 +679,11 @@
                     "id": 45717250,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T08:02:00Z",
-                    "open_issues": 3395,
+                    "last_commit": "2026-11-29T05:47:07Z",
+                    "open_issues": 3433,
                     "owner": "tensorflow",
                     "repo": "tensorflow",
-                    "stars": 201736,
+                    "stars": 201819,
                     "topics": [
                       "deep-learning",
                       "deep-neural-networks",
@@ -962,7 +962,7 @@
                 "open_issues": 49,
                 "owner": "Maratyszcza",
                 "repo": "NNPACK",
-                "stars": 1708,
+                "stars": 1709,
                 "topics": [
                   "convolutional-layers",
                   "cpu",
@@ -2822,8 +2822,8 @@
                 "id": 4509249,
                 "language": "C",
                 "license": "Zlib",
-                "last_commit": "2026-11-28T08:49:05Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T21:38:39Z",
+                "open_issues": 1,
                 "owner": "jamiebullock",
                 "repo": "LibXtract",
                 "stars": 234,
@@ -2917,7 +2917,7 @@
                 "open_issues": 47,
                 "owner": "core-plot",
                 "repo": "core-plot",
-                "stars": 2755,
+                "stars": 2754,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:57:54.609Z"
@@ -2938,7 +2938,7 @@
                 "open_issues": 0,
                 "owner": "v5tech",
                 "repo": "awesome-ios-chart",
-                "stars": 1515,
+                "stars": 1516,
                 "topics": [
                   "chart",
                   "ios-charts",
@@ -3246,7 +3246,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74928,
+            "stars": 74935,
             "topics": []
           },
           "first_seen": "2026-08-28T12:57:54.609Z"
@@ -3267,7 +3267,7 @@
             "open_issues": 67,
             "owner": "prakhar1989",
             "repo": "awesome-courses",
-            "stars": 73223,
+            "stars": 73245,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3290,7 +3290,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-27T07:24:12Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "academic",
             "repo": "awesome-datascience",
             "stars": 30379,
@@ -3325,7 +3325,7 @@
             "open_issues": 97,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23673,
+            "stars": 23671,
             "topics": []
           },
           "first_seen": "2026-08-28T12:57:54.609Z"
@@ -3346,7 +3346,7 @@
             "open_issues": 31,
             "owner": "jivoi",
             "repo": "awesome-ml-for-cybersecurity",
-            "stars": 9589,
+            "stars": 9593,
             "topics": [
               "awesome-list",
               "cyber-security",
@@ -3372,7 +3372,7 @@
             "open_issues": 18,
             "owner": "edobashira",
             "repo": "speech-language-processing",
-            "stars": 2225,
+            "stars": 2226,
             "topics": []
           },
           "first_seen": "2026-08-28T12:57:54.609Z"
@@ -3382,7 +3382,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:57:43.836Z",
+    "last_updated": "2026-11-29T08:52:28.357Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Machine Learning, AI, NLP solutions for iOS. The most recent version of this article can be found on my blog.",
